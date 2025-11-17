@@ -1,0 +1,96 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+/* start for fonts */
+body {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+/* end */
+header{
+    width: 100%;
+}
+.container{
+    width: 1140px;
+    margin: auto;
+}
+.header-section{
+    display: flex;
+}
+li{
+    list-style: none;
+    color: black;
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+}
+.header-section a li{
+    margin-top: 32px;
+    margin-left: 32px;
+    margin-right: 12px;
+}
+.content-1{
+    display: flex;
+}
+.contentp-1{
+    flex-basis: 50%;
+    margin-top: 100px;
+}
+.contentp-2{
+    flex-basis: 50%;
+}
+.contentp-1 h2{
+    color: #1e266d;
+    font-size:42px ;
+    font-weight: 700;
+    line-height:50px ;
+    margin-bottom:15px ;
+}
+.contentp-1 p{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 22px;
+    color: #1e266d;
+    line-height: 28px;
+    font-weight: 300;
+}
+ul{
+    text-align: center;
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+.contentp-1 a{
+    background-color: #2e367d;
+    color: #fff;
+   padding-top: 14px;
+   padding-bottom: 14px;
+   padding-left: 20px;
+   padding-right: 20px;
+   border-radius: 4px;
+    font-size: 16px;
+    text-align: center;
+    font-weight: 400;
+}
+.contentp-1 a:hover{
+    background-color: green;
+}
+.element-1{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    column-gap: 22px;
+   
+}
+.element-e{
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    background-color: #1e26;
+    color: white;
+}
